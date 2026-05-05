@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Трекер часу роботи</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Трекер часу роботи</h1>
+        <div class="form">
+            <input type="text" id="taskName" placeholder="Назва задачі">
+            <input type="time" id="startTime">
+            <input type="time" id="endTime">
+            <button onclick="addTask()">Додати запис</button>
+        </div>
+        <ul id="taskList"></ul>
+        <div id="totalTime">Загальний час: 0 годин 0 хвилин</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+/* --- Глобальні налаштування --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Важливо для правильних відступів */
+    font-family: 'Poppins', sans-serif; /* Сучасний, приємний шрифт */
+}
+
+/* Підключення шрифту Poppins з Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); /* М'який градієнт на фоні */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Центрування по вертикалі на весь екран */
+    padding: 20px;
+}
+
+/* --- Основний контейнер --- */
+.container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* М'яка, глибока тінь */
+    width: 100%;
+    max-width: 480px;
+}
+
+/* --- Заголовок --- */
+h1 {
+    text-align: center;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 30px;
+    font-size: 26px;
+    letter-spacing: -0.5px;
+}
+
+/* --- Форма введення --- */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+/* Стилі для всіх полів введення */
+input {
+    padding: 15px 20px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    font-size: 16px;
+    color: #333;
+    transition: all 0.3s ease; /* Плавна анімація при фокусі */
+    background-color: #fafafa;
+}
+
+/* Ефект при натисканні на поле (фокус) */
+input:focus {
+    outline: none;
+    border-color: #4facfe; /* Колір акценту */
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(79, 172, 254, 0.2);
+}
+
+/* Спеціальний стиль для полів часу, щоб іконка була акуратною */
+input[type="time"] {
+    color: #555;
+    cursor: pointer;
+}
+
+/* --- Кнопка "Додати" --- */
+button {
+    background: linear-gradient(120deg, #4facfe 0%, #00f2fe 100%); /* Красивий градієнт */
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    text-transform: uppercase; /* Текст великими літерами */
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+
+/* Ефекти при наведенні та натисканні на кнопку */
+button:hover {
+    box-shadow: 0 5px 15px rgba(79, 172, 254, 0.4);
+}
+
+button:active {
+    transform: scale(0.98); /* Легке "протискання" при кліку */
+}
+
+/* --- Список записів --- */
+ul {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+/* Стиль кожного елемента списку (li) */
+li {
+    background: #fdfdfd;
+    padding: 15px 20px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #f0f0f0;
+    transition: box-shadow 0.3s ease;
+}
+
+/* Легка тінь при наведенні на елемент списку */
+li:hover {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+}
+
+/* Текст всередині li */
+li span {
+    font-size: 15px;
+    color: #555;
+}
+
+/* Кнопка видалення всередині li */
+.delete-btn {
+    background: #ffeded;
+    color: #ff4d4d;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+    margin-top: 0;
+    transition: background 0.3s ease;
+}
+
+.delete-btn:hover {
+    background: #ff4d4d;
+    color: white;
+    box-shadow: none;
+}
+
+/* --- Загальний час --- */
+#totalTime {
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    color: #444;
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+}
